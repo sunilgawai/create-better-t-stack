@@ -45,8 +45,8 @@
   },
   "homepage": "https://better-t-stack.dev/",
   "scripts": {
-    "build": "tsdown",
-    "dev": "tsdown --watch",
+    "build": "node init && tsdown",
+    "dev": "node init && tsdown --watch",
     "check-types": "tsc --noEmit",
     "check": "biome check --write .",
     "test": "vitest run",
